@@ -1,0 +1,43 @@
+{
+  "upstream_commit": "681d30136e2d9b79fc93d310638cb7eca1e236e9",
+  "list_url_from": "https://raw.githubusercontent.com/liandu2024/clash/refs/heads/main/list/",
+  "list_url_to": "https://raw.githubusercontent.com/GavinLW/clash/refs/heads/main/custom/list/",
+  "prepend_rules": [
+    "ruleset=🌐 Google,https://raw.githubusercontent.com/GavinLW/clash/refs/heads/main/custom/list/Google.list",
+    "ruleset=🌐 Google,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.list",
+    "ruleset=🌐 Google,https://raw.githubusercontent.com/GavinLW/clash/refs/heads/main/custom/list/YouTube.list",
+    "ruleset=🌐 Google,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.list"
+  ],
+  "rules_before": {
+    "ruleset=🍎 Apple,": [
+      "ruleset=🍎✨ AppleAi,https://raw.githubusercontent.com/GavinLW/clash/refs/heads/main/custom/list/AppleAi.list"
+    ],
+    "ruleset=🌍 国外,": [
+      "ruleset=💰 Crypto,https://raw.githubusercontent.com/GavinLW/clash/refs/heads/main/custom/list/Crypto.list",
+      "ruleset=🌍 国外,https://raw.githubusercontent.com/GavinLW/clash/refs/heads/main/custom/list/Subs.list"
+    ]
+  },
+  "group_overrides": {
+    "✨ AI1": "custom_proxy_group=✨ AI1`select`[]DIRECT`[]所有-手动`[]所有-自动`[]港台日新韩-自动`[]台日新韩-自动`[]香港-自动`[]台湾-自动`[]日本-自动`[]新加坡-自动`[]韩国-自动`[]美国-自动`[]AI-GPT-自动`[]其他-自动`[]REJECT",
+    "✨ AI2": "custom_proxy_group=✨ AI2`select`[]DIRECT`[]所有-手动`[]所有-自动`[]港台日新韩-自动`[]台日新韩-自动`[]香港-自动`[]台湾-自动`[]日本-自动`[]新加坡-自动`[]韩国-自动`[]美国-自动`[]AI-GPT-自动`[]其他-自动`[]REJECT",
+    "🍎 Apple": "custom_proxy_group=🍎 Apple`select`[]DIRECT`[]所有-手动`[]所有-自动`[]港台日新韩-自动`[]台日新韩-自动`[]香港-自动`[]台湾-自动`[]日本-自动`[]新加坡-自动`[]韩国-自动`[]美国-自动`[]AI-GPT-自动`[]其他-自动`[]REJECT",
+    "韩国-自动": "custom_proxy_group=韩国-自动`url-test`(广韩|韩国|韓國|KR|首尔|春川|🇰🇷|Korea)`[]REJECT`http://www.gstatic.com/generate_204`180,5,100",
+    "美国-自动": "custom_proxy_group=美国-自动`url-test`(广美|美|US|纽约|波特兰|达拉斯|俄勒|凤凰城|费利蒙|硅谷|拉斯|洛杉|圣何塞|圣克拉|西雅|芝加|🇺🇸|United States)`[]REJECT`http://www.gstatic.com/generate_204`180,5,100",
+    "日本-自动": "custom_proxy_group=日本-自动`url-test`(广日|日本|JP|川日|东京|大阪|泉日|埼玉|沪日|深日|🇯🇵|Japan)`[]REJECT`http://www.gstatic.com/generate_204`180,5,100"
+  },
+  "groups_before": {
+    "✨ AI1": [
+      "custom_proxy_group=🌐 Google`select`[]韩美日-自动`[]韩国-自动`[]美国-自动`[]日本-自动`[]REJECT"
+    ],
+    "🍎 Apple": [
+      "custom_proxy_group=🍎✨ AppleAi`select`[]DIRECT`[]所有-手动`[]所有-自动`[]港台日新韩-自动`[]台日新韩-自动`[]香港-自动`[]台湾-自动`[]日本-自动`[]新加坡-自动`[]韩国-自动`[]美国-自动`[]AI-GPT-自动`[]其他-自动`[]REJECT"
+    ],
+    "🌍 国外": [
+      "custom_proxy_group=💰 Crypto`select`[]香港-自动`[]台湾-自动`[]日本-自动`[]韩国-自动`[]所有-手动`[]所有-自动`[]其他-自动`[]DIRECT`[]REJECT"
+    ],
+    "所有-手动": [
+      "custom_proxy_group=韩美日-自动`url-test`(广韩|韩国|韓國|KR|首尔|春川|🇰🇷|Korea|广美|美|US|纽约|波特兰|达拉斯|俄勒|凤凰城|费利蒙|硅谷|拉斯|洛杉|圣何塞|圣克拉|西雅|芝加|🇺🇸|United States|广日|日本|JP|川日|东京|大阪|泉日|埼玉|沪日|深日|🇯🇵|Japan)`[]REJECT`http://www.gstatic.com/generate_204`180,5,100",
+      "custom_proxy_group=AI-GPT-自动`url-test`(GPT|AI|gpt|ai)`http://www.gstatic.com/generate_204`180,5,100"
+    ]
+  }
+}

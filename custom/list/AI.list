@@ -61,5 +61,3 @@ DOMAIN-SUFFIX,googleapis.cn
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,signalr.net
 
-# Codex API
-DOMAIN-SUFFIX,proxyprompt.cn
